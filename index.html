@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>流光旅人 PVP 隨機抽籤賽程系統</title>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.9.0/p5.min.js"></script>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background-color: #f5f5f5;
+            overflow-x: hidden;
+        }
+
+        #main-container {
+            display: flex;
+            flex-direction: column;
+            height: 100vh;
+        }
+
+        /* 讓畫布區域可以滾動，防止賽程太長跑版 */
+        #canvas-parent {
+            flex-grow: 1;
+            overflow: auto;
+            position: relative;
+            /* 關鍵：讓 sketch.js 的選單相對於此定位 */
+            background-color: white;
+            border-top: 1px solid #ddd;
+        }
+
+        canvas {
+            display: block;
+        }
+    </style>
+</head>
+
+<body>
+    <div id="main-container">
+    </div>
+    <script src="sketch.js"></script>
+</body>
+
+</html>
